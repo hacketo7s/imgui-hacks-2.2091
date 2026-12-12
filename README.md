@@ -1,6 +1,9 @@
 # imgui-hacks-2.2091
 
-made with help of geode bindings (as usual lol) <br>
+made with help of geode bindings addresses (as usual lol) <br>
+standalone dll with minhook, specifically a Proxy dll for libcocos2d
+the proxy.def file was made with a program in one of my other repositories i forgot
+
 Some hacks I made while I was away from my main laptop working on startpos cloning <br>
 
 I tried a fair bit to make clicks on the imgui panel go to the game, but idk and its not THAT big of a deal for me. <br>
